@@ -1,4 +1,4 @@
-@mixin text_transform($style: none) {
+@mixin text-transform($style: none) {
   text-transform: $style;
 }
 
@@ -7,13 +7,13 @@
 }
 
 @mixin ttl {
-  @include text_transform(lowercase);
+  @include text-transform(lowercase);
 }
 
 @mixin ttu {
-  @include text_transform(uppercase);
+  @include text-transform(uppercase);
 }
 
 @mixin ttn {
-  @include text_transform(none);
+  @include text-transform(none);
 }

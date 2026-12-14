@@ -3,8 +3,6 @@
 }
 
 @mixin list {
-    &:before {
-    content: "\200B"; /* add zero-width space */
-   }
-	@include list-style-type(none);
+	// Safari stops announcing lists as lists when the marker is `none`
+	@include list-style-type("");
 }

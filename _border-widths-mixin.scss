@@ -1,20 +1,20 @@
-@mixin bw0 {
+@mixin bw-0 {
   border-width: 0;
 }
-@mixin bw1 {
-  border-width: var(--border-width-1);
+@mixin bw-1 {
+  border-width: var(--bw-1);
 }
-@mixin bw2 {
-  border-width: var(--border-width-2);
+@mixin bw-2 {
+  border-width: var(--bw-2);
 }
-@mixin bw3 {
-  border-width: var(--border-width-3);
+@mixin bw-3 {
+  border-width: var(--bw-3);
 }
-@mixin bw4 {
-  border-width: var(--border-width-4);
+@mixin bw-4 {
+  border-width: var(--bw-4);
 }
-@mixin bw5 {
-  border-width: var(--border-width-5);
+@mixin bw-5 {
+  border-width: var(--bw-5);
 }
 @mixin bt-0 {
   border-top-width: 0;

@@ -1,40 +1,40 @@
-@mixin mw1 {
-  max-width: var(--max-width-1);
+@mixin mw-1 {
+  max-width: var(--mw-1);
 }
 
-@mixin mw2 {
-  max-width: var(--max-width-2);
+@mixin mw-2 {
+  max-width: var(--mw-2);
 }
 
-@mixin mw3 {
-  max-width: var(--max-width-3);
+@mixin mw-3 {
+  max-width: var(--mw-3);
 }
 
-@mixin mw4 {
-  max-width: var(--max-width-4);
+@mixin mw-4 {
+  max-width: var(--mw-4);
 }
 
-@mixin mw5 {
-  max-width: var(--max-width-5);
+@mixin mw-5 {
+  max-width: var(--mw-5);
 }
 
-@mixin mw6 {
-  max-width: var(--max-width-6);
+@mixin mw-6 {
+  max-width: var(--mw-6);
 }
 
-@mixin mw7 {
-  max-width: var(--max-width-7);
+@mixin mw-7 {
+  max-width: var(--mw-7);
 }
 
-@mixin mw8 {
-  max-width: var(--max-width-8);
+@mixin mw-8 {
+  max-width: var(--mw-8);
 }
 
-@mixin mw9 {
-  max-width: var(--max-width-9);
+@mixin mw-9 {
+  max-width: var(--mw-9);
 }
 
-@mixin mw-100 {
+@mixin mw-100p {
   max-width: 100%;
 }
 
