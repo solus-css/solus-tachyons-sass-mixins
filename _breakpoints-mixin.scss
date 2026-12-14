@@ -1,5 +1,5 @@
 //  Helper mixin for generating custom breakpoints
-//  $breakepoints is defined in _varriables.scss
+//  $breakpoints is defined in _variables.scss
 $bkpt-suffix: "";
 @mixin generate-breakpoints {
   @each $breakpoint, $media in $breakpoints {
