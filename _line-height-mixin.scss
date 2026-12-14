@@ -1,9 +1,9 @@
 @mixin lh-solid {
-  line-height: var(--line-height-solid);
+  line-height: var(--lh-solid);
 }
 @mixin lh-title {
-  line-height: var(--line-height-title);
+  line-height: var(--lh-title);
 }
 @mixin lh-copy {
-  line-height: var(--line-height-copy);
+  line-height: var(--lh-copy);
 }

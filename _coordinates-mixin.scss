@@ -34,31 +34,31 @@
 @mixin left-2 {
   left: 2rem;
 }
-@mixin top--1 {
+@mixin top-n1 {
   top: -1rem;
 }
-@mixin right--1 {
+@mixin right-n1 {
   right: -1rem;
 }
-@mixin bottom--1 {
+@mixin bottom-n1 {
   bottom: -1rem;
 }
-@mixin left--1 {
+@mixin left-n1 {
   left: -1rem;
 }
-@mixin top--2 {
+@mixin top-n2 {
   top: -2rem;
 }
-@mixin right--2 {
+@mixin right-n2 {
   right: -2rem;
 }
-@mixin bottom--2 {
+@mixin bottom-n2 {
   bottom: -2rem;
 }
-@mixin left--2 {
+@mixin left-n2 {
   left: -2rem;
 }
-@mixin absolute--fill {
+@mixin absolute-fill {
   top: 0;
   right: 0;
   bottom: 0;

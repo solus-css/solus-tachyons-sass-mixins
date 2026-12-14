@@ -1,13 +1,13 @@
 @mixin measure {
-  max-width: $measure;
+  max-width: var(--measure);
 }
 
 @mixin measure-wide {
-  max-width: $measure-wide;
+  max-width: var(--measure-wide);
 }
 
 @mixin measure-narrow {
-  max-width: $measure-narrow;
+  max-width: var(--measure-narrow);
 }
 
 @mixin indent {
@@ -20,7 +20,7 @@
   font-variant: small-caps;
 }
 
-@mixin truncate($width: "") {
+@mixin truncate($width: null) {
   @if $width {
     max-width: $width;
   }

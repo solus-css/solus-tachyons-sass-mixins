@@ -1,76 +1,76 @@
-@mixin w1 {
-  width: var(--width-1);
+@mixin w-1 {
+  width: var(--w-1);
 }
 
-@mixin w2 {
-  width: var(--width-2);
+@mixin w-2 {
+  width: var(--w-2);
 }
 
-@mixin w3 {
-  width: var(--width-3);
+@mixin w-3 {
+  width: var(--w-3);
 }
 
-@mixin w4 {
-  width: var(--width-4);
+@mixin w-4 {
+  width: var(--w-4);
 }
 
-@mixin w5 {
-  width: var(--width-5);
+@mixin w-5 {
+  width: var(--w-5);
 }
 
-@mixin w-10 {
+@mixin w-10p {
   width: 10%;
 }
 
-@mixin w-20 {
+@mixin w-20p {
   width: 20%;
 }
 
-@mixin w-25 {
+@mixin w-25p {
   width: 25%;
 }
 
-@mixin w-30 {
+@mixin w-30p {
   width: 30%;
 }
 
-@mixin w-33 {
+@mixin w-33p {
   width: 33%;
 }
 
-@mixin w-34 {
+@mixin w-34p {
   width: 34%;
 }
 
-@mixin w-40 {
+@mixin w-40p {
   width: 40%;
 }
 
-@mixin w-50 {
+@mixin w-50p {
   width: 50%;
 }
 
-@mixin w-60 {
+@mixin w-60p {
   width: 60%;
 }
 
-@mixin w-70 {
+@mixin w-70p {
   width: 70%;
 }
 
-@mixin w-75 {
+@mixin w-75p {
   width: 75%;
 }
 
-@mixin w-80 {
+@mixin w-80p {
   width: 80%;
 }
 
-@mixin w-90 {
+@mixin w-90p {
   width: 90%;
 }
 
-@mixin w-100 {
+@mixin w-100p {
   width: 100%;
 }
 

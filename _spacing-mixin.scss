@@ -1,479 +1,479 @@
-@mixin pa0 {
+@mixin pa-0 {
   padding: var(--spacing-none);
 }
 
-@mixin pa1 {
+@mixin pa-1 {
   padding: var(--spacing-extra-small);
 }
 
-@mixin pa2 {
+@mixin pa-2 {
   padding: var(--spacing-small);
 }
 
-@mixin pa3 {
+@mixin pa-3 {
   padding: var(--spacing-medium);
 }
 
-@mixin pa4 {
+@mixin pa-4 {
   padding: var(--spacing-large);
 }
 
-@mixin pa5 {
+@mixin pa-5 {
   padding: var(--spacing-extra-large);
 }
 
-@mixin pa6 {
+@mixin pa-6 {
   padding: var(--spacing-extra-extra-large);
 }
 
-@mixin pa7 {
+@mixin pa-7 {
   padding: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin pl0 {
+@mixin pl-0 {
   padding-left: var(--spacing-none);
 }
 
-@mixin pl1 {
+@mixin pl-1 {
   padding-left: var(--spacing-extra-small);
 }
 
-@mixin pl2 {
+@mixin pl-2 {
   padding-left: var(--spacing-small);
 }
 
-@mixin pl3 {
+@mixin pl-3 {
   padding-left: var(--spacing-medium);
 }
 
-@mixin pl4 {
+@mixin pl-4 {
   padding-left: var(--spacing-large);
 }
 
-@mixin pl5 {
+@mixin pl-5 {
   padding-left: var(--spacing-extra-large);
 }
 
-@mixin pl6 {
+@mixin pl-6 {
   padding-left: var(--spacing-extra-extra-large);
 }
 
-@mixin pl7 {
+@mixin pl-7 {
   padding-left: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin pr0 {
+@mixin pr-0 {
   padding-right: var(--spacing-none);
 }
 
-@mixin pr1 {
+@mixin pr-1 {
   padding-right: var(--spacing-extra-small);
 }
 
-@mixin pr2 {
+@mixin pr-2 {
   padding-right: var(--spacing-small);
 }
 
-@mixin pr3 {
+@mixin pr-3 {
   padding-right: var(--spacing-medium);
 }
 
-@mixin pr4 {
+@mixin pr-4 {
   padding-right: var(--spacing-large);
 }
 
-@mixin pr5 {
+@mixin pr-5 {
   padding-right: var(--spacing-extra-large);
 }
 
-@mixin pr6 {
+@mixin pr-6 {
   padding-right: var(--spacing-extra-extra-large);
 }
 
-@mixin pr7 {
+@mixin pr-7 {
   padding-right: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin pb0 {
+@mixin pb-0 {
   padding-bottom: var(--spacing-none);
 }
 
-@mixin pb1 {
+@mixin pb-1 {
   padding-bottom: var(--spacing-extra-small);
 }
 
-@mixin pb2 {
+@mixin pb-2 {
   padding-bottom: var(--spacing-small);
 }
 
-@mixin pb3 {
+@mixin pb-3 {
   padding-bottom: var(--spacing-medium);
 }
 
-@mixin pb4 {
+@mixin pb-4 {
   padding-bottom: var(--spacing-large);
 }
 
-@mixin pb5 {
+@mixin pb-5 {
   padding-bottom: var(--spacing-extra-large);
 }
 
-@mixin pb6 {
+@mixin pb-6 {
   padding-bottom: var(--spacing-extra-extra-large);
 }
 
-@mixin pb7 {
+@mixin pb-7 {
   padding-bottom: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin pt0 {
+@mixin pt-0 {
   padding-top: var(--spacing-none);
 }
 
-@mixin pt1 {
+@mixin pt-1 {
   padding-top: var(--spacing-extra-small);
 }
 
-@mixin pt2 {
+@mixin pt-2 {
   padding-top: var(--spacing-small);
 }
 
-@mixin pt3 {
+@mixin pt-3 {
   padding-top: var(--spacing-medium);
 }
 
-@mixin pt4 {
+@mixin pt-4 {
   padding-top: var(--spacing-large);
 }
 
-@mixin pt5 {
+@mixin pt-5 {
   padding-top: var(--spacing-extra-large);
 }
 
-@mixin pt6 {
+@mixin pt-6 {
   padding-top: var(--spacing-extra-extra-large);
 }
 
-@mixin pt7 {
+@mixin pt-7 {
   padding-top: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin pv0 {
+@mixin pv-0 {
   padding-top: var(--spacing-none);
   padding-bottom: var(--spacing-none);
 }
 
-@mixin pv1 {
+@mixin pv-1 {
   padding-top: var(--spacing-extra-small);
   padding-bottom: var(--spacing-extra-small);
 }
 
-@mixin pv2 {
+@mixin pv-2 {
   padding-top: var(--spacing-small);
   padding-bottom: var(--spacing-small);
 }
 
-@mixin pv3 {
+@mixin pv-3 {
   padding-top: var(--spacing-medium);
   padding-bottom: var(--spacing-medium);
 }
 
-@mixin pv4 {
+@mixin pv-4 {
   padding-top: var(--spacing-large);
   padding-bottom: var(--spacing-large);
 }
 
-@mixin pv5 {
+@mixin pv-5 {
   padding-top: var(--spacing-extra-large);
   padding-bottom: var(--spacing-extra-large);
 }
 
-@mixin pv6 {
+@mixin pv-6 {
   padding-top: var(--spacing-extra-extra-large);
   padding-bottom: var(--spacing-extra-extra-large);
 }
 
-@mixin pv7 {
+@mixin pv-7 {
   padding-top: var(--spacing-extra-extra-extra-large);
   padding-bottom: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin ph0 {
+@mixin ph-0 {
   padding-right: var(--spacing-none);
   padding-left: var(--spacing-none);
 }
 
-@mixin ph1 {
+@mixin ph-1 {
   padding-right: var(--spacing-extra-small);
   padding-left: var(--spacing-extra-small);
 }
 
-@mixin ph2 {
+@mixin ph-2 {
   padding-right: var(--spacing-small);
   padding-left: var(--spacing-small);
 }
 
-@mixin ph3 {
+@mixin ph-3 {
   padding-right: var(--spacing-medium);
   padding-left: var(--spacing-medium);
 }
 
-@mixin ph4 {
+@mixin ph-4 {
   padding-right: var(--spacing-large);
   padding-left: var(--spacing-large);
 }
 
-@mixin ph5 {
+@mixin ph-5 {
   padding-right: var(--spacing-extra-large);
   padding-left: var(--spacing-extra-large);
 }
 
-@mixin ph6 {
+@mixin ph-6 {
   padding-right: var(--spacing-extra-extra-large);
   padding-left: var(--spacing-extra-extra-large);
 }
 
-@mixin ph7 {
+@mixin ph-7 {
   padding-right: var(--spacing-extra-extra-extra-large);
   padding-left: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin ma0 {
+@mixin ma-0 {
   margin: var(--spacing-none);
 }
 
-@mixin ma1 {
+@mixin ma-1 {
   margin: var(--spacing-extra-small);
 }
 
-@mixin ma2 {
+@mixin ma-2 {
   margin: var(--spacing-small);
 }
 
-@mixin ma3 {
+@mixin ma-3 {
   margin: var(--spacing-medium);
 }
 
-@mixin ma4 {
+@mixin ma-4 {
   margin: var(--spacing-large);
 }
 
-@mixin ma5 {
+@mixin ma-5 {
   margin: var(--spacing-extra-large);
 }
 
-@mixin ma6 {
+@mixin ma-6 {
   margin: var(--spacing-extra-extra-large);
 }
 
-@mixin ma7 {
+@mixin ma-7 {
   margin: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin ml0 {
+@mixin ml-0 {
   margin-left: var(--spacing-none);
 }
 
-@mixin ml1 {
+@mixin ml-1 {
   margin-left: var(--spacing-extra-small);
 }
 
-@mixin ml2 {
+@mixin ml-2 {
   margin-left: var(--spacing-small);
 }
 
-@mixin ml3 {
+@mixin ml-3 {
   margin-left: var(--spacing-medium);
 }
 
-@mixin ml4 {
+@mixin ml-4 {
   margin-left: var(--spacing-large);
 }
 
-@mixin ml5 {
+@mixin ml-5 {
   margin-left: var(--spacing-extra-large);
 }
 
-@mixin ml6 {
+@mixin ml-6 {
   margin-left: var(--spacing-extra-extra-large);
 }
 
-@mixin ml7 {
+@mixin ml-7 {
   margin-left: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin mr0 {
+@mixin mr-0 {
   margin-right: var(--spacing-none);
 }
 
-@mixin mr1 {
+@mixin mr-1 {
   margin-right: var(--spacing-extra-small);
 }
 
-@mixin mr2 {
+@mixin mr-2 {
   margin-right: var(--spacing-small);
 }
 
-@mixin mr3 {
+@mixin mr-3 {
   margin-right: var(--spacing-medium);
 }
 
-@mixin mr4 {
+@mixin mr-4 {
   margin-right: var(--spacing-large);
 }
 
-@mixin mr5 {
+@mixin mr-5 {
   margin-right: var(--spacing-extra-large);
 }
 
-@mixin mr6 {
+@mixin mr-6 {
   margin-right: var(--spacing-extra-extra-large);
 }
 
-@mixin mr7 {
+@mixin mr-7 {
   margin-right: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin mb0 {
+@mixin mb-0 {
   margin-bottom: var(--spacing-none);
 }
 
-@mixin mb1 {
+@mixin mb-1 {
   margin-bottom: var(--spacing-extra-small);
 }
 
-@mixin mb2 {
+@mixin mb-2 {
   margin-bottom: var(--spacing-small);
 }
 
-@mixin mb3 {
+@mixin mb-3 {
   margin-bottom: var(--spacing-medium);
 }
 
-@mixin mb4 {
+@mixin mb-4 {
   margin-bottom: var(--spacing-large);
 }
 
-@mixin mb5 {
+@mixin mb-5 {
   margin-bottom: var(--spacing-extra-large);
 }
 
-@mixin mb6 {
+@mixin mb-6 {
   margin-bottom: var(--spacing-extra-extra-large);
 }
 
-@mixin mb7 {
+@mixin mb-7 {
   margin-bottom: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin mt0 {
+@mixin mt-0 {
   margin-top: var(--spacing-none);
 }
 
-@mixin mt1 {
+@mixin mt-1 {
   margin-top: var(--spacing-extra-small);
 }
 
-@mixin mt2 {
+@mixin mt-2 {
   margin-top: var(--spacing-small);
 }
 
-@mixin mt3 {
+@mixin mt-3 {
   margin-top: var(--spacing-medium);
 }
 
-@mixin mt4 {
+@mixin mt-4 {
   margin-top: var(--spacing-large);
 }
 
-@mixin mt5 {
+@mixin mt-5 {
   margin-top: var(--spacing-extra-large);
 }
 
-@mixin mt6 {
+@mixin mt-6 {
   margin-top: var(--spacing-extra-extra-large);
 }
 
-@mixin mt7 {
+@mixin mt-7 {
   margin-top: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin mv0 {
+@mixin mv-0 {
   margin-top: var(--spacing-none);
   margin-bottom: var(--spacing-none);
 }
 
-@mixin mv1 {
+@mixin mv-1 {
   margin-top: var(--spacing-extra-small);
   margin-bottom: var(--spacing-extra-small);
 }
 
-@mixin mv2 {
+@mixin mv-2 {
   margin-top: var(--spacing-small);
   margin-bottom: var(--spacing-small);
 }
 
-@mixin mv3 {
+@mixin mv-3 {
   margin-top: var(--spacing-medium);
   margin-bottom: var(--spacing-medium);
 }
 
-@mixin mv4 {
+@mixin mv-4 {
   margin-top: var(--spacing-large);
   margin-bottom: var(--spacing-large);
 }
 
-@mixin mv5 {
+@mixin mv-5 {
   margin-top: var(--spacing-extra-large);
   margin-bottom: var(--spacing-extra-large);
 }
 
-@mixin mv6 {
+@mixin mv-6 {
   margin-top: var(--spacing-extra-extra-large);
   margin-bottom: var(--spacing-extra-extra-large);
 }
 
-@mixin mv7 {
+@mixin mv-7 {
   margin-top: var(--spacing-extra-extra-extra-large);
   margin-bottom: var(--spacing-extra-extra-extra-large);
 }
 
-@mixin mh0 {
+@mixin mh-0 {
   margin-right: var(--spacing-none);
   margin-left: var(--spacing-none);
 }
 
-@mixin mh1 {
+@mixin mh-1 {
   margin-right: var(--spacing-extra-small);
   margin-left: var(--spacing-extra-small);
 }
 
-@mixin mh2 {
+@mixin mh-2 {
   margin-right: var(--spacing-small);
   margin-left: var(--spacing-small);
 }
 
-@mixin mh3 {
+@mixin mh-3 {
   margin-right: var(--spacing-medium);
   margin-left: var(--spacing-medium);
 }
 
-@mixin mh4 {
+@mixin mh-4 {
   margin-right: var(--spacing-large);
   margin-left: var(--spacing-large);
 }
 
-@mixin mh5 {
+@mixin mh-5 {
   margin-right: var(--spacing-extra-large);
   margin-left: var(--spacing-extra-large);
 }
 
-@mixin mh6 {
+@mixin mh-6 {
   margin-right: var(--spacing-extra-extra-large);
   margin-left: var(--spacing-extra-extra-large);
 }
 
-@mixin mh7 {
+@mixin mh-7 {
   margin-right: var(--spacing-extra-extra-extra-large);
   margin-left: var(--spacing-extra-extra-extra-large);
 }

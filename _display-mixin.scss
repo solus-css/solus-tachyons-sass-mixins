@@ -31,7 +31,7 @@
 @mixin dt-column-group {
 	display: table-column-group;
 }
-@mixin dt--fixed {
+@mixin dt-fixed {
 	width: 100%;
 	table-layout: fixed;
 }

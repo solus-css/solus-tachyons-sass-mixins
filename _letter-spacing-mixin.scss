@@ -1,9 +1,9 @@
 @mixin tracked {
-  letter-spacing: var(--letter-spacing-1);
+  letter-spacing: var(--tracked);
 }
 @mixin tracked-tight {
-  letter-spacing: var(--letter-spacing-tight);
+  letter-spacing: var(--tracked-tight);
 }
 @mixin tracked-mega {
-  letter-spacing: var(--letter-spacing-2);
+  letter-spacing: var(--tracked-mega);
 }

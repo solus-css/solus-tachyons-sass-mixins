@@ -34,6 +34,6 @@
 //  wait
 //  zoom-in
 //  zoom-out
-@mixin cursor($value: "pointer") {
+@mixin cursor($value: pointer) {
 	cursor: $value;
 }

@@ -24,9 +24,11 @@
   }
 }
 
-@mixin hide-child($child: child) {
-  opacity: 0;
-  transition: opacity 0.15s ease-in;
+@mixin hide-child($child: ".child") {
+  #{$child} {
+    opacity: 0;
+    transition: opacity 0.15s ease-in;
+  }
 
   &:hover #{$child},
   &:focus #{$child},

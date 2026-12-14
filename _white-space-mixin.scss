@@ -15,5 +15,5 @@
 }
 
 @mixin ws-pre-wrap {
-  @include white-space(pre);
+  @include white-space(pre-wrap);
 }

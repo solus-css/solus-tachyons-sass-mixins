@@ -1,5 +1,9 @@
 @mixin input-reset {
   appearance: none;
+
+  &::-moz-focus-inner {
+    @include moz-inner-reset;
+  }
 }
 
 @mixin moz-inner-reset {
